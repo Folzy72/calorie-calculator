@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #fff;
+  color: #111;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+.app {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+section {
+  margin: 0 0 24px;
+  padding: 0 0 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin: 0 0 7px;
+}
+
+.text-input {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  min-height: 36px;
+  margin: 0 0 12px;
+  padding: 7px 9px;
+  border: 1px solid #888;
+  border-radius: 2px;
+  background: #fff;
+  color: #111;
+  font: inherit;
+}
+
+.grams-input {
+  max-width: 180px;
+}
+
+button {
+  min-height: 32px;
+  padding: 5px 11px;
+  border: 1px solid #888;
+  border-radius: 2px;
+  background: #f3f3f3;
+  color: #111;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #e8e8e8;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: .5;
+}
+
+.food-results {
+  margin-top: 12px;
+}
+
+.food-choice {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 0 5px;
+  text-align: left;
+  background: #fff;
+}
+
+.plain-button {
+  margin-left: 7px;
+}
+
+.items-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.items-list li {
+  margin: 0 0 9px;
+  line-height: 1.5;
+}
+
+.total {
+  margin: 18px 0 12px;
+  font-size: 17px;
+}
+
+.error {
+  color: #b00020;
+}
+
+.note {
+  color: #555;
+  font-size: 13px;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 14px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .items-list li {
+    padding-bottom: 7px;
+  }
+
+  .items-list .plain-button {
+    display: block;
+    margin: 5px 0 0;
+  }
+}
